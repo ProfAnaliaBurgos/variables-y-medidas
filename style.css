@@ -1,0 +1,131 @@
+/**
+ * DELIVETECH - DESIGN SYSTEM CONFIGURATION
+ * Hoja de estilos global para la arquitectura y consistencia de la interfaz.
+ */
+
+:root {
+  /* ==========================================================================
+     1. SISTEMA CROMÁTICO (PALETA DE COLORES)
+     ========================================================================== */
+  --color-brand-primary: #ff471a;   /* Tono principal de la marca (Acciones de Delivery) */
+  --color-brand-secondary: #00b359; /* Tono secundario (Éxito, Disponible, Confirmado) */
+  --color-text-dark: #2d2d2d;       /* Texto principal / Títulos de alta jerarquía */
+  --color-text-muted: #6c757d;      /* Texto secundario / Descripciones de platos */
+  --color-bg-main: #f8f9fa;         /* Fondo general de la aplicación */
+  --color-bg-card: #ffffff;         /* Fondo de tarjetas de productos y contenedores */
+  --color-border: #e9ecef;          /* Líneas divisorias y contornos de campos */
+
+  /* ==========================================================================
+     2. ESCALA TIPOGRÁFICA (MEDIDAS RELATIVAS CON REM)
+     ========================================================================== */
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  --font-size-h1: 2.25rem;   /* 36px - Títulos principales de pantallas */
+  --font-size-h2: 1.75rem;   /* 28px - Títulos de secciones (Categorías) */
+  --font-size-h3: 1.25rem;   /* 20px - Títulos de tarjetas de producto */
+  --font-size-body: 1rem;    /* 16px - Texto base de párrafos e ingredientes */
+  --font-size-sm: 0.875rem;  /* 14px - Metadatos (Tiempos de envío, precios reducidos) */
+  --font-size-xs: 0.75rem;   /* 12px - Etiquetas secundarias o alertas */
+
+  /* ==========================================================================
+     3. SISTEMA DE ESPACIADO (MARGIN Y PADDING BASADO EN ESPACIO BASE DE 4px)
+     ========================================================================== */
+  --space-xs: 0.25rem; /* 4px - Ajustes milimétricos inter-elementos */
+  --space-sm: 0.5rem;  /* 8px - Espaciado interno de inputs y textos contiguos */
+  --space-md: 1rem;    /* 16px - Padding estándar de tarjetas y márgenes de bloques */
+  --space-lg: 1.5rem;  /* 24px - Separación entre secciones estructurales */
+  --space-xl: 3rem;    /* 48px - Márgenes de cabeceras superiores */
+
+  /* ==========================================================================
+     4. COMPONENTES DE INTERFAZ (BOTONES Y BORDES ESTÁNDAR)
+     ========================================================================== */
+  /* Dimensiones estructurales para Botones */
+  --btn-padding-y: 0.75rem;  /* Relleno vertical del botón */
+  --btn-padding-x: 1.5rem;   /* Relleno horizontal del botón */
+  --btn-font-size: 1rem;     /* Tamaño de fuente en botones */
+  
+  /* Dimensiones para Entradas de Datos (Inputs) */
+  --input-padding-y: 0.625rem;
+  --input-padding-x: 1rem;
+
+  /* Radio de curvatura (Bordes redondeados) */
+  --radius-sm: 4px;   /* Botones pequeños y etiquetas de estado */
+  --radius-md: 8px;   /* Inputs, selectores y botones principales */
+  --radius-lg: 16px;  /* Tarjetas de restaurantes o platos principales */
+  --radius-full: 9999px; /* Botones flotantes circulares (Carrito, Perfil) */
+
+  /* Efectos de elevación base */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================================================
+   5. REAJUSTE Y NORMALIZACIÓN GLOBAL
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box; /* Garantiza que el padding no altere las dimensiones declaradas */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body);
+  color: var(--font-text-dark);
+  background-color: var(--color-bg-main);
+  line-height: 1.5; /* Interlineado estandarizado para legibilidad */
+}
+
+/* ==========================================================================
+   6. IMPLEMENTACIÓN DE COMPONENTES DE EJEMPLO (DELIVETECH)
+   ========================================================================== */
+
+/* Estructura Estándar de Tarjeta de Producto */
+.product-card {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-md);
+}
+
+.product-card__title {
+  font-size: var(--font-size-h3);
+  margin-bottom: var(--space-xs);
+  color: var(--color-text-dark);
+}
+
+.product-card__description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+/* Botón de Acción Principal (Ej: Añadir al carrito) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-brand-primary);
+  color: #ffffff;
+  font-size: var(--btn-font-size);
+  font-weight: 600;
+  padding: var(--btn-padding-y) var(--btn-padding-x);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  width: 100%; /* Adaptable al contenedor de la tarjeta */
+  text-decoration: none;
+}
+
+/* Componente de Entrada de Datos (Ej: Dirección de Envío / Buscador) */
+.form-input {
+  width: 100%;
+  padding: var(--input-padding-y) var(--input-padding-x);
+  font-size: var(--font-size-body);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: #ffffff;
+  outline: none;
+}

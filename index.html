@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DeliveTech - Panel de Control Modelo</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Agrego este pequeño contenedor elástico solo para que en la pantalla 
+       del proyector no se estire al 100% del monitor y simule un celular */
+    .app-container {
+      max-width: 420px;
+      margin: var(--space-lg) auto;
+      padding: 0 var(--space-md);
+    }
+    .app-header {
+      margin-bottom: var(--space-lg);
+      margin-top: var(--space-md);
+    }
+    .search-section {
+      margin-bottom: var(--space-lg);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-container">
+
+    <header class="app-header">
+      <h1 style="font-size: var(--font-size-h1); color: var(--color-brand-primary); font-weight: 800; margin-bottom: var(--space-xs);">
+        ⚡ DeliveTech
+      </h1>
+      <p style="font-size: var(--font-size-sm); color: var(--color-text-muted);">
+        Infraestructura Técnica para tu Bajón
+      </p>
+    </header>
+
+    <section class="search-section">
+      <input 
+        type="text" 
+        class="form-input" 
+        placeholder="🔍 Buscar platos, combos o locales..."
+      >
+    </section>
+
+    <main class="menu-section">
+      
+      <h2 style="font-size: var(--font-size-h2); margin-bottom: var(--space-md);">
+        Destacados del Día
+      </h2>
+
+      <article class="product-card">
+        <h3 class="product-card__title">Combo Compilador Doble</h3>
+        <p class="product-card__description">
+          Dos medallones de carne smash de 120g, queso cheddar nativo derretido en cascada y aderezo secreto libre de bugs. Incluye papas.
+        </p>
+        <button class="btn-primary">Añadir al Pedido</button>
+      </article>
+
+      <article class="product-card">
+        <h3 class="product-card__title">Pizza Array Especial</h3>
+        <p class="product-card__description">
+          Muzarela premium indexada desde 0, salsa de tomate artesanal, aceitunas verdes alineadas en el eje horizontal y orégano espolvoreado.
+        </p>
+        <button class="btn-primary">Añadir al Pedido</button>
+      </article>
+
+      <article class="product-card">
+        <h3 class="product-card__title">Papas Fritas Stack Overflow</h3>
+        <p class="product-card__description">
+          Porción gigante de papas rústicas crujientes con una montaña de cheddar, panceta crocante y verdeo para evitar el desborde de memoria.
+        </p>
+        <button class="btn-primary">Añadir al Pedido</button>
+      </article>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
